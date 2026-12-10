@@ -55,4 +55,29 @@ modules:
       - install -Dm644 flatpak-data/io.github.yesser_studios.Yesser-Calculator.desktop -t ${FLATPAK_DEST}/share/applications/
       - install -Dm644 flatpak-data/io.github.yesser_studios.Yesser-Calculator.svg -t ${FLATPAK_DEST}/share/icons/hicolor/scalable/apps
       - install -Dm644 flatpak-data/io.github.yesser_studios.Yesser-Calculator.metainfo.xml -t ${FLATPAK_DEST}/share/metainfo
+
+  - name: ExponentOperations
+    buildsystem: simple
+    sources:
+      - type: git
+        url: https://github.com/yesser-studios/yesser-calculator.git
+        tag: 1.4.0
+        commit: edfd7dd03f8de9cbeb8babc6f4dd9ffe10eeae1b
+      - ./nuget-sources.json
+    build-commands:
+      - dotnet publish YesserCalculator.ExponentOperations/YesserCalculator.ExponentOperations.csproj -c Release --no-self-contained --source ./nuget-sources
       - mkdir -p ${FLATPAK_DEST}/extensions
+      - install -Dm644 YesserCalculator.ExponentOperations/bin/Release/net10.0/publish/YesserCalculator.ExponentOperations.dll -t ${FLATPAK_DEST}/extensions/
+
+  - name: TrigonometryOperations
+    buildsystem: simple
+    sources:
+      - type: git
+        url: https://github.com/yesser-studios/yesser-calculator.git
+        tag: 1.4.0
+        commit: edfd7dd03f8de9cbeb8babc6f4dd9ffe10eeae1b
+      - ./nuget-sources.json
+    build-commands:
+      - dotnet publish YesserCalculator.TrigonometryOperations/YesserCalculator.TrigonometryOperations.csproj -c Release --no-self-contained --source ./nuget-sources
+      - mkdir -p ${FLATPAK_DEST}/extensions
+      - install -Dm644 YesserCalculator.TrigonometryOperations/bin/Release/net10.0/publish/YesserCalculator.TrigonometryOperations.dll -t ${FLATPAK_DEST}/extensions/
