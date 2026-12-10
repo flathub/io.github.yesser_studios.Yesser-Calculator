@@ -22,6 +22,7 @@ finish-args:
 
 add-extensions:
   io.github.yesser_studios.Yesser_Calculator.Extension:
+    version: "1.4.0"
     directory: extensions
     subdirectories: true
     merge-dirs: .
