@@ -20,6 +20,14 @@ finish-args:
   - --share=ipc
   - --env=DOTNET_ROOT=/app/lib/dotnet
 
+add-extensions:
+  io.github.yesser_studios.Yesser_Calculator.Extension:
+    directory: extensions
+    subdirectories: true
+    merge-dirs: .
+    autodelete: true
+    no-autodownload: false
+
 modules:
   - name: dotnet
     buildsystem: simple
