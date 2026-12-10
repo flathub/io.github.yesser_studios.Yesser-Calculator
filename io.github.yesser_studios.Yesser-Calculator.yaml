@@ -40,8 +40,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/yesser-studios/yesser-calculator.git
-        tag: 1.4.0
-        commit: edfd7dd03f8de9cbeb8babc6f4dd9ffe10eeae1b
+        tag: flatpak-extensions
+        commit: 9dd6d43299057b0a7e6a23d27914118ac4ff6df9
       - ./nuget-sources.json
     build-commands:
       - dotnet publish YesserCalculator/YesserCalculator.csproj -c Release --no-self-contained --source ./nuget-sources
@@ -61,8 +61,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/yesser-studios/yesser-calculator.git
-        tag: 1.4.0
-        commit: edfd7dd03f8de9cbeb8babc6f4dd9ffe10eeae1b
+        tag: flatpak-extensions
+        commit: 9dd6d43299057b0a7e6a23d27914118ac4ff6df9
       - ./nuget-sources.json
     build-commands:
       - dotnet publish YesserCalculator.ExponentOperations/YesserCalculator.ExponentOperations.csproj -c Release --no-self-contained --source ./nuget-sources
@@ -74,8 +74,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/yesser-studios/yesser-calculator.git
-        tag: 1.4.0
-        commit: edfd7dd03f8de9cbeb8babc6f4dd9ffe10eeae1b
+        tag: flatpak-extensions
+        commit: 9dd6d43299057b0a7e6a23d27914118ac4ff6df9
       - ./nuget-sources.json
     build-commands:
       - dotnet publish YesserCalculator.TrigonometryOperations/YesserCalculator.TrigonometryOperations.csproj -c Release --no-self-contained --source ./nuget-sources
