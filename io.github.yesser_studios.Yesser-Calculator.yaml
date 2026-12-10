@@ -27,7 +27,7 @@ add-extensions:
     subdirectories: true
     merge-dirs: .
     autodelete: true
-    no-autodownload: false
+    no-autodownload: true
 
 modules:
   - name: dotnet
